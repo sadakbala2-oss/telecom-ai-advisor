@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/chroma/
+data/pages/
+.streamlit/secrets.toml
+.DS_Store
+
